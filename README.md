@@ -24,10 +24,9 @@ It includes model development, threat analysis, and an interactive Streamlit app
 - **Pandas, NumPy**
 - **Scikit-Learn**
 - **XGBoost**
-- **Optuna**
 - **SMOTE (Imbalanced-Learn)**
 - **Streamlit**
-- **Matplotlib / Seaborn**
+- **Matplotlib**
 
 ---
 
